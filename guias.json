@@ -2,8 +2,8 @@
  "esquema": 1,
  "parche": "5.0.0",
  "nombre": "New Horizons",
- "fecha": "2026-12-20",
- "rev": "2026-12-23T03:27:25Z",
+ "fecha": "2026-12-23",
+ "rev": "2026-12-23T03:40:28Z",
  "html": {
   "inicio": "<h2>Bounty con la Titan, carga con la Cutlass y ROC en Pyro IV</h2>\n<p class=\"lead\">Todo está calculado para el parche LIVE 5.0.0 \"New Horizons\" (18 dic 2026). Los métodos de varios millones por hora (salvage grande, hauling Master en Pyro, InterSec contra Vanduul) piden naves más grandes o grupo: son el objetivo a medio plazo.</p>",
   "siguiente": "<h3>Siguiente nave que más multiplica ingresos</h3>\n<div class=\"grid\">\n<div><div class=\"big\">Drake Vulture</div><p>Salvage en solitario, tranquilo. El buffer pasó de 13 a 16 SCU en 4.10.3. El RMC se vende hasta a {{top:RMC}} aUEC/SCU.</p></div>\n<div><div class=\"big\">MISC Prospector</div><p>Minería de Quantainium ({{media:Quantainium}} aUEC/SCU) y Stileron ({{media:Stileron}}). En Nyx I las rocas son más densas y rinde mejor que la MOLE. En 5.0 los pedidos de Shubin piden mucha menos cantidad.</p></div>\n<div><div class=\"big\">Carguero 100+ SCU</div><p>Hauling interestelar: en 4.10.3 hasta 1,14 M por contrato (rango Master). En 5.0 va por rango del Interstellar Transport Guild. Se puede alquilar antes de comprar.</p></div>\n</div>",
@@ -47,7 +47,7 @@
       "Alas (2× S3, gimbal)",
       "Omnisky IX Cannon",
       "2× M5A Cannon",
-      "25 % más DPS que la Omnisky IX; láser, sin munición",
+      "25 % más DPS que la Omnisky IX y 43 % más en fuego sostenido (4.10.3); láser, sin munición",
       39000,
       "t-m5a",
       [
@@ -142,13 +142,13 @@
      "2 a 3 tripulantes",
      "~2.010.960 aUEC en New Deal (Lorville)"
     ],
-    "intro": "Pon cuatro M5A Cannon en las armas del piloto y sube escudo, planta y refrigeradores a grado A de tienda. En 5.0 su casco medio gana entre un 21 % y un 130 % de armadura: ahora es tu nave más resistente. La torreta tripulada vale con las CF-337 de serie porque casi siempre volarás solo.",
+    "intro": "Sube primero el escudo a grado A de tienda y después pon cuatro M5A Cannon en las armas del piloto; mientras ahorras, usa las CF-337 de la torreta. Luego, planta y refrigeradores. En 5.0 su casco medio gana entre un 21 % y un 130 % de armadura: ahora es tu nave más resistente.",
     "rows": [
      [
       "Armas del piloto (4× S3)",
-      "Mezcla de serie",
+      "2× Mantis GT-220 y 2× CF-337",
       "4× M5A Cannon",
-      "Láser, sin munición; en 5.0 la energía sube más que la bala",
+      "Láser, sin munición; en 5.0 la energía sube más que la bala. Cada una cuesta {{pieza:M5A Cannon}} aUEC: cómpralas de dos en dos, después del escudo",
       78000,
       "c-m5a",
       [
@@ -157,17 +157,17 @@
       ]
      ],
      [
-      "Alternativa armas piloto",
-      "",
-      "Ya no la recomiendo (2× M5A + 2× Mantis GT-220)",
-      "En 4.10.3 la gatling dañaba a través del escudo; en 5.0 el escudo absorbe hasta el 80 % de la bala",
+      "Mientras ahorras",
+      "2× Mantis GT-220 y 2× CF-337",
+      "4× CF-337, gratis",
+      "Pasa las dos CF-337 de la torreta a los huecos de las Mantis y las Mantis a la torreta. Dan el 80 % del DPS de cuatro M5A (67 % en fuego sostenido, 4.10.3). No está probado en el juego. No mezcles Mantis con láser: en 5.0 el escudo absorbe hasta el 80 % de la bala",
       0
      ],
      [
       "Torreta tripulada (S5, 2× S3)",
       "2× CF-337 Panther",
       "Mantener",
-      "Solo importa si llevas artillero",
+      "Solo importa si llevas artillero; si vuelas solo, aprovecha sus CF-337 en las armas del piloto",
       0
      ],
      [
