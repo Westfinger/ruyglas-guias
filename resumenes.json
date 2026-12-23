@@ -1,0 +1,97 @@
+{
+  "4.5.0": [
+    "Llega la ingeniería: red de recursos y terminal de ingeniería, gestión de energía, fusibles y relés, reparar y cambiar componentes a mano, incendios, calor y autodestrucción.",
+    "Nuevo sistema de blindaje y escudos de nave.",
+    "Rebalance de cazas ligeros e interceptores (incluye toda la serie Avenger) y de las naves de carreras.",
+    "Botín renovado (DC, zonas disputadas, Onyx, laboratorio de Jorrit) y recetas de Wikelo actualizadas; reajuste económico del refinado.",
+    "Cascos físicos, nuevos accesorios de arma y rebalance de armas FPS.",
+    "Renderizador Vulkan mejorado y realidad virtual experimental. Más de 150 errores y cierres corregidos."
+  ],
+  "4.6.0": [
+    "Misiones \"Clearing The Air\" de ayuda a la Alianza en Levski y quioscos de suministro de naves Kel-To.",
+    "LAMP: visión de amplificación de luz en cabina (ya funciona en la serie Avenger).",
+    "Ajustes a la ingeniería y al blindaje de naves, renovación de la serie Aurora y cambios en los misiles de vehículos terrestres.",
+    "Más restos para salvamento e información de recolectables en el mapa estelar.",
+    "Más de 160 errores corregidos."
+  ],
+  "4.7.0": [
+    "Estaciones Breaker (Operation Breaker) en Nyx con minería de Savrillium.",
+    "Inventario rehecho y primera versión de fabricación (Fabricator y planos).",
+    "Revisión de calidad y distribución de minerales.",
+    "Nueva nave: RSI Aurora Mk II. Wikelo ofrece naves nuevas. La Avenger Titan pasa a poder alquilarse.",
+    "Escudos y blindaje con umbral mínimo de daño, asistencia de puntería por radar y radares físicos como componente.",
+    "Estaciones de servicio de Nyx que puedes fijar como hogar; nuevas armaduras y arte de armas FPS renovado."
+  ],
+  "4.7.1": [
+    "Nueva nave: MISC Hull B (carguera con espina extensible).",
+    "Nuevo vehículo: Greycat UTV (biplaza que carga cajas de 1 SCU).",
+    "Mejoras en las estaciones Breaker (más Savrillium y mejor calidad) y arreglos de inventario."
+  ],
+  "4.7.2": [
+    "Paquete de misiones de Nyx 2: nuevas facciones criminales.",
+    "Contratos nuevos: mensajería, recuperar carga, oleadas de naves, recompensas en Nyx, bombardeos en Stanton y salvamento pagado de Adagio."
+  ],
+  "4.8.0": [
+    "Reinicio completo de la economía (wipe), el primero desde la 4.0.",
+    "Grupos de Ataque Táctico (TSG): nueva actividad en grupo por fases.",
+    "Tolerancia a fuerzas G y trajes de vuelo; misiones de repostaje y mejoras al repostaje.",
+    "Recuperación de objetos: los loadouts de nave se conservan. Servicio de hangar para naves.",
+    "Naves nuevas: Drake Ironclad y Ironclad Assault, módulo Command de Drake, Drake Pitbull, Origin M80, MISC Starlite y Aegis Tiburon; Hammerhead Gold Standard.",
+    "Rebalance de blindaje, escudos, armas, munición y componentes de nave.",
+    "Nuevas armas FPS: ballesta UltiFlex y granada de plasma Kastak."
+  ],
+  "4.8.1": [
+    "Batallas de naves V3: misiones de \"Defender ubicación\" en 149 bases mineras de Stanton y Pyro, con 6 niveles de dificultad, scrip y planos como premio."
+  ],
+  "4.8.2": [
+    "Naves nuevas y muchos arreglos, sobre todo para Ironclad, módulo Command, MPUV y personajes que se quedaban guardados."
+  ],
+  "4.8.3": [
+    "Vuelve XenoThreat a Stanton (evento hasta el 15 de julio): defender naves alienígenas, oleadas de cazas, tenientes y su fragata Idris."
+  ],
+  "4.9.0": [
+    "Nuevas misiones fijas de apoyo a Recco Battaglia.",
+    "Marcadores de impacto en combate de naves y rebalance de armas de vehículo.",
+    "Soporte de munición en bodega (Ordnance Cargo Holder) y mejoras en los quioscos de los montacargas.",
+    "Nuevo fusil FPS: Behring CQ7 (bullpup) y traje de combate Bellator.",
+    "Mejor sonido de pasadas y limpieza de vehículos abandonados."
+  ],
+  "4.10.0": [
+    "Vuelve el Asedio de Orison (versión 2) y Recco Battaglia.",
+    "Llega el instanciado de contenido y el escalado de servidores por instancias.",
+    "Rebalance de combustible de hidrógeno y cuántico, blindaje de vehículos y armas de nave; cambios en precios, reclamaciones y disponibilidad.",
+    "Cambios en el intercambio de Wikelo y en botín y probabilidades de drop.",
+    "Armadura superpesada BUL-H4 y ametralladora Vendetta; nuevo fusil HDGW Arlington.",
+    "Arreglado: botones de cabina de todas las Avenger que se activaban al mover el cursor a una pantalla cercana."
+  ],
+  "4.10.1": [
+    "Evento temporal Orison Relief Support: contratos para reconstruir Orison tras el asedio (hasta la 4.10.2).",
+    "Vehículos terrestres con \"muerte suave\" (quedan inutilizados en vez de explotar).",
+    "Mejor calidad del botín de criaturas y plantas, más accesorios de arma en tiendas y mejor reparto de carga en transportes."
+  ],
+  "4.10.2": [
+    "Evento RSI Discovery Month en Stanton por la llegada de la Constellation Mk V Centaurus.",
+    "Serie Constellation Mk IV rehecha.",
+    "Cambios en la resistencia de escudos y limpieza de vehículos.",
+    "Red de física rehecha (Physics Networking Overhaul).",
+    "Arreglado: en todas las Cutlass, bajar la rampa trasera levantaba la nave e impedía entrar por las puertas laterales."
+  ],
+  "4.10.3": [
+    "Exposición Intergaláctica Aeroespacial 2956 en New Babbage: más de 200 naves y vehículos para probar gratis.",
+    "Incursión Vanduul en Nyx: nuevos contratos de InterSec Defense Solutions (desde rango 1), con Blades, Glaives, Scythes, Stingers y el destructor Mauler.",
+    "Naves nuevas: RSI Galaxy y Anvil Liberator. Radares de tamaño 3, soportes de bombas y más naves a la venta por aUEC.",
+    "Nuevo fusil FPS: LBCO Skarnov DMR.",
+    "Ajustes de salvamento, combate contra Vanduul, misiones, reputación y armas de nave."
+  ],
+  "5.0.0": [
+    "En LIVE desde el 18 de diciembre de 2026. Estrena Genesis, la nueva tecnología de planetas, y Nyx I, el primer planeta de Nyx, con poblados, cuevas y puestos generados con Starchitect.",
+    "Misiones: tableros de contratos en los salones de gremio de Nyx I, con reputación separada de gremio y de facción, y algunas recompensas en planos.",
+    "Combate de naves rebalanceado: el daño de energía sube en torno a un 145 %, el balístico hasta un 116 % y el de misiles y torpedos un 145 %. Los duelos entre naves pequeñas duran menos y las naves grandes aguantan mucho más.",
+    "Blindaje y escudos: los cazas ligeros pierden cerca de un 8 % de blindaje y los cascos medianos ganan entre un 21 y un 130 %. Los escudos de tamaño 1 y 2 se regeneran un 30 % más rápido, pero tardan más en empezar.",
+    "Naves y vehículos nuevos: Origin M60, MISC Raptor, MISC Pelican, Greycat MFC y Anvil HM6 Auxilia. También hay tres armas personales de energía: rifle ASD Model-K2, ametralladora Verdict y pistola Hellion.",
+    "Minería: yacimientos de superficie rehechos en Nyx I, sobre roca y campos de rocas, con zonas de muchas piedras pequeñas. Además, las armaduras ya caben en las mochilas."
+  ],
+  "5.1.0": [
+    "Previsto: el resto de planetas de Nyx."
+  ]
+}

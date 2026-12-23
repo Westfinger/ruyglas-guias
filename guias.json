@@ -1,0 +1,968 @@
+{
+ "esquema": 1,
+ "parche": "5.0.0",
+ "nombre": "New Horizons",
+ "fecha": "2026-12-20",
+ "rev": "2026-12-23T03:27:25Z",
+ "html": {
+  "inicio": "<h2>Bounty con la Titan, carga con la Cutlass y ROC en Pyro IV</h2>\n<p class=\"lead\">Todo está calculado para el parche LIVE 5.0.0 \"New Horizons\" (18 dic 2026). Los métodos de varios millones por hora (salvage grande, hauling Master en Pyro, InterSec contra Vanduul) piden naves más grandes o grupo: son el objetivo a medio plazo.</p>",
+  "siguiente": "<h3>Siguiente nave que más multiplica ingresos</h3>\n<div class=\"grid\">\n<div><div class=\"big\">Drake Vulture</div><p>Salvage en solitario, tranquilo. El buffer pasó de 13 a 16 SCU en 4.10.3. El RMC se vende hasta a {{top:RMC}} aUEC/SCU.</p></div>\n<div><div class=\"big\">MISC Prospector</div><p>Minería de Quantainium ({{media:Quantainium}} aUEC/SCU) y Stileron ({{media:Stileron}}). En Nyx I las rocas son más densas y rinde mejor que la MOLE. En 5.0 los pedidos de Shubin piden mucha menos cantidad.</p></div>\n<div><div class=\"big\">Carguero 100+ SCU</div><p>Hauling interestelar: en 4.10.3 hasta 1,14 M por contrato (rango Master). En 5.0 va por rango del Interstellar Transport Guild. Se puede alquilar antes de comprar.</p></div>\n</div>",
+  "hangar": "<p class=\"lead\">Loadouts PvE para volar solo, revisados para 5.0.0. Los componentes militares y sigilosos siguen sin venderse en tienda, así que aquí va primero lo que puedes comprar (grado A industrial, competición o civil).</p>\n<div class=\"warn\">Combate en 5.0: energía +145 % de daño, balística hasta +116 % y misiles +145 %. El escudo absorbe hasta el 80 % de la bala. La Titan (caza ligero) pierde un 8 % de armadura; la Cutlass (casco medio) gana entre un 21 % y un 130 %. Escudos S1: +17 % capacidad y +30 % regeneración; S2: −4 % y +30 %. Los DPS de abajo son de 4.10.3: las proporciones entre láseres no cambian.</div>",
+  "hangarNota": "<p class=\"mu\">Monta y comprueba DPS, energía y firma en <a href=\"https://www.erkul.games\">erkul.games</a> o <a href=\"https://www.spviewer.eu\">SPViewer</a>.</p>",
+  "hangarPie": "<div class=\"warn\">Militares (FR-66, FR-86, JS-300, JS-400, Glacier, Avalanche) solo salen de botín en centros de distribución, búnkeres, ASD y pecios de Nyx, de planos de fabricación o del mercado entre jugadores. Un JS-400 ronda los 5 M aUEC allí.</div>",
+  "contratos": "<p class=\"lead\">Pago base del contrato mejor pagado de cada tipo en 4.10.3, como referencia: los pagos de 5.0 aún no están publicados. En 5.0 los contratos de gremio se cogen en los tablones del Guild Hall. En naranja, lo que puedes hacer ya con tu flota.</p>",
+  "contratosPie": "<div class=\"g2\">\n<div class=\"pn\">\n<h3>Tu plan con la Titan y la Cutlass</h3>\n<ol class=\"steps\">\n<li><b>Bounty con la Titan (VLRT, LRT, MRT).</b> Cada tier se desbloquea con una misión de certificación del Bounty Hunters Guild.</li>\n<li><b>Pasa a HRT en cuanto puedas.</b> Siguen dando 4.000 de reputación, y en 5.0 los umbrales de rango bajan mucho (dato del PTU). Para HRT conviene la Cutlass, que en 5.0 aguanta bastante más que la Titan.</li>\n<li><b>Hauling con la Cutlass.</b> 46 SCU dan para contratos Small. En 5.0 búscalos en el tablón del Interstellar Transport Guild (haz antes su misión de introducción). La Titan (8 SCU) solo hace Extra Small.</li>\n<li><b>ERT con ayuda.</b> Unas 450.000 aUEC base. La Cutlass con un amigo en la torreta es lo realista.</li>\n<li><b>Siguiente nave.</b> Vulture o un carguero de 100+ SCU para saltar a millones por hora.</li>\n</ol>\n</div>\n<div class=\"pn\">\n<h3>Cambios de 5.0 que afectan al dinero</h3>\n<ul class=\"li\">\n<li><b>Guild Halls:</b> los Career Contract Boards (Mercenary, Interstellar Transport, United Resource Workers, Science) dan aUEC, reputación y rango; los Notice Boards solo aUEC. Ves la recompensa antes de aceptar.</li>\n<li>Los contratos altos piden reputación y rango de gremio; en hauling, más rango abre rutas más largas y mejor pagadas.</li>\n<li>Umbrales de reputación mucho más bajos (PTU, sin confirmar): bounty Agent de 10.000 a 2.100; hauling Master de 237.750 a 16.600. Mira la app Reputation: quizá ya subiste.</li>\n<li>\"Assist Ship In Combat\" está desactivado por ahora.</li>\n<li>Un ascensor de carga entrega varias misiones a la vez y devuelve la carga sobrante.</li>\n<li>Misión nueva de Hockrow: da un MISC Pelican (Hockrow 4, Transport y Mercenary Guild 5).</li>\n</ul>\n<h3 style=\"margin-top:14px\">Rangos de hauling</h3>\n<p>Cada corporación lleva su reputación: Trainee, Rookie, Junior, Member, Experienced, Senior, Master. Interestelar y Solar se abren en Member; los contratos Large en Experienced. En 5.0 se suma el rango del Interstellar Transport Guild.</p>\n<div class=\"warn\">La caja máxima de la Cutlass es de 2 SCU y los Small pueden traer cajas de 4 SCU: mira el tamaño de caja antes de aceptar.</div>\n</div>\n</div>\n<div class=\"pn\">\n<h3>Avisos</h3>\n<ul class=\"li\">\n<li>Los pagos de bounty de tiers bajos y medios vienen de una guía de 4.9; pueden haber cambiado.</li>\n<li>ERT: la guía de 4.10.3 da 448.250 a 457.250 aUEC y la de 4.9 daba 90.000 a 120.000. Confírmalo en el gestor de contratos.</li>\n<li>Fallos de 5.0: equipo que desaparece al entrar (mira el inventario de tu ubicación de origen), colas y errores de almacenamiento en Area18. Nyx I es sin ley y hay jugadores acampando cerca de los Guild Halls.</li>\n<li>5.0 no hizo wipe: conservas aUEC, naves y objetos. CIG sigue considerando el aUEC borrable en el futuro.</li>\n</ul>\n</div>",
+  "recursos": "<p class=\"lead\">Tu mejor bucle hoy: <b style=\"color:#fff\">ROC en Pyro IV a por Feynmaline ({{rango:Feynmaline}} aUEC/SCU)</b>, con el ROC en la bodega de la Cutlass. Pyro es sin ley: aterriza cerca y no te alejes cargado. A pie, Bloom concentra Aphorite, Dolivine y la posibilidad de Janalite.</p>",
+  "wikelo": "<p class=\"lead\">Casi todas las naves de Wikelo piden Favors más algunos objetos raros. Los Favors no se compran: se ganan entregando contratos de \"moneda\" en una Emporium. En 5.0 llegan cinco naves nuevas que se pagan con metamateriales (abajo). Mira siempre el holograma de la Emporium antes de farmear.</p>",
+  "wikeloNota": "<p class=\"mu\">Confianza media: lo dice una guía de comunidad de 4.9 o 4.10.2 y no está confirmado en la wiki para 4.10.3.</p>",
+  "favNota": "<p style=\"margin-top:12px\">Aparte, 24 SCU de <b>Quantainium</b> dan 1 <b>Polaris Bit</b> (no un Favor).</p>",
+  "wikeloComo": "<h3>Cómo funciona</h3>\n<ul class=\"li\">\n<li><b>Emporiums en Stanton:</b> Dasi Station (Hurston), Selo Station (Crusader, Yela) y Kinga Station (microTech). Entrega en la misma estación donde aceptaste; la recompensa sale en su inventario local.</li>\n<li><b>Entrega:</b> en el ascensor de carga de la Emporium.</li>\n<li><b>Contrato inicial</b> \"Wikelo Arrive to System\": 1 Berry Blend Smoothie y 1 Ermer Family Farms Fat Free Ice Cream (tienda exacta sin confirmar).</li>\n<li><b>Reputación:</b> New Customer, Very Good Customer, Very Best Customer. Tratos como Most Special Wolf o Idris-P piden rango alto.</li>\n</ul>",
+  "wikeloMas": "<div class=\"pn\">\n<h3>Novedades de 5.0</h3>\n<ul class=\"li\">\n<li><b>Cinco naves nuevas</b> con librea única y componentes mejorados: Aegis Tiburon, Drake Pitbull, Drake Ironclad, Drake Ironclad Assault y MISC Starlite.</li>\n<li>Se pagan con <b>metamateriales</b>: cuatro tipos fabricados con materias primas de calidad alta. Los planos salen de misiones de Wikelo; abandonarlas cuenta igual. Ironclad y Tiburon piden cantidades grandes.</li>\n<li>El \"Loot Refresh\" mete recompensas antes exclusivas de Wikelo en el botín de zonas sandbox.</li>\n<li>No he visto cambios en los tratos de Favors. Las recetas vienen de un resumen del PTU: confírmalas en el holograma.</li>\n</ul>\n</div>\n<div class=\"pn\">\n<h3>Ruta para tu primer Favor</h3>\n<ol class=\"steps\">\n<li><b>Titan:</b> contratos de Foxwell (Mercenary Guild) para MG Scrip. Los pilotos Ace sueltan cascos y medallas.</li>\n<li><b>Cutlass, en paralelo:</b> Align &amp; Mine en Aberdeen o Daymar para Carinite con el multitool. Si cae Carinite (Pure), guárdalo: lo piden varias naves.</li>\n<li><b>Más adelante:</b> Headhunters en Pyro con la Cutlass para Council Scrip, y Valakkar irradiados en Pyro I para perlas.</li>\n</ol>\n</div>",
+  "wikeloPie": "<div class=\"warn\">Sin fuente fiable todavía: el sistema de ASD Onyx (marcado como Stanton), las cantidades de metamateriales de cada nave nueva, dónde sale Large Artifact Fragment y la tienda de la comida del contrato inicial. Dime qué nave de Wikelo quieres y preparo la lista de la compra exacta.</div>",
+  "fuentes": "<p class=\"lead\">Esta app resume las cuatro guías del proyecto. Todas están revisadas para Alpha 5.0.0 \"New Horizons\" LIVE (build 5.0.0-LIVE.13468618, del 18 de diciembre de 2026).</p>",
+  "chip": "Pagos de misiones 5.0 <b>aún sin publicar</b>",
+  "refNota": "Hay unas 18 en total; estas son las confirmadas. Cada una procesa mejor unos minerales: compara el presupuesto en la terminal.",
+  "refMetodo": "<div class=\"warn\">Evita XCR Reaction y Kazen Winnowing con mineral caro. Los tooltips del juego sobre tiempos y rendimientos están mal: fíate del presupuesto de la terminal.</div>\n<p>Gemas de ROC y a pie: se venden tal cual en la terminal de admin. Mineral de nave: se refina en un Refinery Deck y se vende como carga en una Trading Console.</p>",
+  "eqNota": "Loadouts de láser de Prospector y MOLE de una guía de 4.7; no ha habido cambios de láseres desde entonces según las notas revisadas."
+ },
+ "data": {
+  "ships": {
+   "titan": {
+    "name": "Aegis Avenger Titan",
+    "specs": [
+     "8 SCU",
+     "Caza ligero",
+     "1 tripulante"
+    ],
+    "intro": "Para cazarrecompensas y combate ligero, lo que más rinde sigue siendo poner dos M5A Cannon en las alas: un 25 % más de DPS que las Omnisky IX de serie (684 frente a 547 en 4.10.3; 5.0 sube igual todos los láseres), sin gastar munición. En 5.0 la Titan tiene menos armadura: prioriza escudos y no te quedes quieto.",
+    "rows": [
+     [
+      "Nariz (S4, gimbal)",
+      "Revenant Gatling S4",
+      "Mantener Revenant, o AD4B si la encuentras",
+      "Ambas 1.266 DPS en 4.10.3. En 5.0 la bala sube menos y el escudo la absorbe más: si erkul muestra que una láser S4 (M6A Cannon) la supera, cámbiala",
+      0
+     ],
+     [
+      "Alas (2× S3, gimbal)",
+      "Omnisky IX Cannon",
+      "2× M5A Cannon",
+      "25 % más DPS que la Omnisky IX; láser, sin munición",
+      39000,
+      "t-m5a",
+      [
+       2,
+       "M5A Cannon"
+      ]
+     ],
+     [
+      "Escudos (2× S1)",
+      "Bulwark",
+      "2× Palisade (industrial, A)",
+      "Mejor escudo S1 de tienda; en 5.0 los S1 ganan capacidad y regeneración. FR-66 (militar) si cae de botín",
+      396000,
+      "t-pal",
+      [
+       2,
+       "Palisade"
+      ]
+     ],
+     [
+      "Planta de energía (S1)",
+      "Endurance",
+      "LumaCore (competición, A)",
+      "Recomendada en guías PvE de 4.x; JS-300 (militar) solo de botín",
+      242000,
+      "t-luma",
+      [
+       1,
+       "LumaCore"
+      ]
+     ],
+     [
+      "Refrigeradores (2× S1)",
+      "Bracer",
+      "2× Ultra-Flow (industrial, A)",
+      "Mejor S1 de tienda; Glacier (militar) solo de botín",
+      172000,
+      "t-uf",
+      [
+       2,
+       "Ultra-Flow"
+      ]
+     ],
+     [
+      "Misiles (2× rack S3)",
+      "4× Ignite II S2",
+      "Mantener y reponer",
+      "En 5.0 hacen un 145 % más de daño: úsalos para tumbar escudos",
+      0
+     ],
+     [
+      "Quantum (S1)",
+      "Expedition",
+      "Mantener",
+      "No compensa en una nave de 8 SCU",
+      0
+     ]
+    ],
+    "warn": "La armadura y varios componentes figuran como bloqueados en la wiki: comprueba en erkul qué ranuras se pueden cambiar. Con una sola planta S1, mira también que la energía alcanza para las M5A con escudos activos; no está verificado.",
+    "pts": [
+     [
+      0.5,
+      0.1,
+      "Nariz S4",
+      12
+     ],
+     [
+      0.27,
+      0.5,
+      "Ala S3",
+      -12
+     ],
+     [
+      0.73,
+      0.5,
+      "Ala S3",
+      12
+     ],
+     [
+      0.5,
+      0.64,
+      "Escudos, planta, refrig.",
+      12
+     ]
+    ]
+   },
+   "cutlass": {
+    "name": "Drake Cutlass Black",
+    "specs": [
+     "46 SCU",
+     "Multirol",
+     "2 a 3 tripulantes",
+     "~2.010.960 aUEC en New Deal (Lorville)"
+    ],
+    "intro": "Pon cuatro M5A Cannon en las armas del piloto y sube escudo, planta y refrigeradores a grado A de tienda. En 5.0 su casco medio gana entre un 21 % y un 130 % de armadura: ahora es tu nave más resistente. La torreta tripulada vale con las CF-337 de serie porque casi siempre volarás solo.",
+    "rows": [
+     [
+      "Armas del piloto (4× S3)",
+      "Mezcla de serie",
+      "4× M5A Cannon",
+      "Láser, sin munición; en 5.0 la energía sube más que la bala",
+      78000,
+      "c-m5a",
+      [
+       4,
+       "M5A Cannon"
+      ]
+     ],
+     [
+      "Alternativa armas piloto",
+      "",
+      "Ya no la recomiendo (2× M5A + 2× Mantis GT-220)",
+      "En 4.10.3 la gatling dañaba a través del escudo; en 5.0 el escudo absorbe hasta el 80 % de la bala",
+      0
+     ],
+     [
+      "Torreta tripulada (S5, 2× S3)",
+      "2× CF-337 Panther",
+      "Mantener",
+      "Solo importa si llevas artillero",
+      0
+     ],
+     [
+      "Escudo (S2)",
+      "STOP",
+      "Rampart (industrial, A)",
+      "Mejor S2 de tienda; en 5.0 los S2 pierden un 4 % de capacidad pero regeneran un 30 % más rápido. FR-86 (militar) si lo consigues",
+      396000,
+      "c-ram",
+      [
+       1,
+       "Rampart"
+      ]
+     ],
+     [
+      "Planta de energía (S2)",
+      "DayBreak",
+      "Genoa (industrial, A) o Lotus (civil, A, más barata)",
+      "JS-400 (militar) solo de botín o fabricación. Cuento la Genoa; la Lotus sale por {{pieza:Lotus}} aUEC",
+      463000,
+      "c-gen",
+      [
+       1,
+       "Genoa"
+      ]
+     ],
+     [
+      "Refrigeradores (2× S2)",
+      "ColdSnap",
+      "2× SnowPack (industrial, A)",
+      "Avalanche (militar) solo de botín",
+      346000,
+      "c-sp",
+      [
+       2,
+       "Snowpack"
+      ]
+     ],
+     [
+      "Misiles",
+      "Tempest II S2 y Arrester III S3",
+      "Mantener y reponer",
+      "En 5.0 hacen un 145 % más de daño",
+      0
+     ],
+     [
+      "Quantum (S2)",
+      "Odyssey",
+      "Mantener",
+      "Cámbialo solo si haces muchos viajes largos de carga",
+      0
+     ]
+    ],
+    "warn": "La Cutlass lleva un ROC en la bodega (confirmado en una guía de 4.1). Aún no hay guías de loadout de la comunidad para 5.0; toca compararlas cuando salgan.",
+    "pts": [
+     [
+      0.46,
+      0.07,
+      "",
+      0
+     ],
+     [
+      0.54,
+      0.07,
+      "2× S3 morro",
+      12
+     ],
+     [
+      0.28,
+      0.2,
+      "S3",
+      -12
+     ],
+     [
+      0.72,
+      0.2,
+      "S3",
+      12
+     ],
+     [
+      0.14,
+      0.24,
+      "",
+      0
+     ],
+     [
+      0.86,
+      0.24,
+      "Misiles",
+      12
+     ],
+     [
+      0.5,
+      0.37,
+      "Torreta S5",
+      12
+     ],
+     [
+      0.5,
+      0.7,
+      "Bodega 46 SCU",
+      12
+     ]
+    ]
+   }
+  },
+  "shops": [
+   [
+    "Palisade (escudo)",
+    "S1",
+    "198.000",
+    "CRU-L4, New Babbage",
+    "Palisade"
+   ],
+   [
+    "LumaCore (planta)",
+    "S1",
+    "242.000",
+    "Area18, New Babbage y muchas terminales",
+    "LumaCore"
+   ],
+   [
+    "Ultra-Flow (refrigerador)",
+    "S1",
+    "86.000",
+    "New Babbage, CRU-L4",
+    "Ultra-Flow"
+   ],
+   [
+    "Rampart (escudo)",
+    "S2",
+    "396.000",
+    "New Babbage y varias Platinum Bay",
+    "Rampart"
+   ],
+   [
+    "Genoa (planta)",
+    "S2",
+    "451.000 a 475.000",
+    "Everus Harbor, New Babbage",
+    "Genoa"
+   ],
+   [
+    "Lotus (planta)",
+    "S2",
+    "176.000",
+    "Orison y varias Platinum Bay",
+    "Lotus"
+   ],
+   [
+    "SnowPack (refrigerador)",
+    "S2",
+    "173.000",
+    "Area18, New Babbage",
+    "Snowpack"
+   ],
+   [
+    "M5A Cannon (arma)",
+    "S3",
+    "19.000 a 20.000",
+    "Centermass (Area18, New Babbage), Crusader Showroom (Orison), CRU-L5, HUR-L5",
+    "M5A Cannon"
+   ]
+  ],
+  "missions": [
+   [
+    "InterSec contra Vanduul (Nyx)",
+    2878250,
+    "hasta 2.878.250",
+    "Combate pesado en grupo · Sr. Contractor · riesgo alto",
+    0,
+    "No, salvo en grupo"
+   ],
+   [
+    "Hauling Red Wind (Pyro)",
+    2113750,
+    "hasta 2.113.750",
+    "Carguero grande · Master · piratas en Pyro",
+    0,
+    "No"
+   ],
+   [
+    "Hauling Covalex interestelar",
+    1139750,
+    "hasta 1.139.750",
+    "Carguero grande · Master · 1 a 1,5 M/h con RAFT o Hull-B (est.)",
+    0,
+    "No"
+   ],
+   [
+    "Minería, pedidos de Shubin",
+    1014250,
+    "747.250 a 1.014.250",
+    "Prospector o mayor · Veteran · roca volátil",
+    0,
+    "No"
+   ],
+   [
+    "Salvage grande (Adagio)",
+    979750,
+    "hasta 979.750",
+    "Vulture, Reclaimer, C2 · Contractor · varios M/h (est.) · riesgo bajo",
+    0,
+    "No"
+   ],
+   [
+    "Combat Gauntlet",
+    0,
+    "~1 M/h (est.)",
+    "Caza capaz · riesgo medio · cifra por hora, no por contrato",
+    1,
+    "Titan, probablemente"
+   ],
+   [
+    "Bounty ERT",
+    457250,
+    "448.250 a 457.250",
+    "Corsair, Vanguard o grupo · certificación ERT · riesgo alto",
+    1,
+    "Cutlass con artillero"
+   ],
+   [
+    "Bounty HRT y VHRT",
+    65000,
+    "30.000 a 65.000",
+    "Unos cientos de miles por sesión · riesgo medio",
+    1,
+    "Sí, con cuidado"
+   ],
+   [
+    "Bounty VLRT a MRT",
+    25000,
+    "miles a 25.000",
+    "Avenger Titan · certificación por tier · riesgo bajo",
+    1,
+    "Sí, Titan"
+   ],
+   [
+    "Hauling Rookie (Small, 24 SCU)",
+    30000,
+    "decenas de miles",
+    "46 SCU basta · rango Rookie · riesgo bajo",
+    1,
+    "Sí, Cutlass"
+   ],
+   [
+    "Trading",
+    0,
+    "depende del capital",
+    "Cualquier carguero · arriesgas tu aUEC",
+    1,
+    "Sí, a pequeña escala"
+   ]
+  ],
+  "res": {
+   "nave": {
+    "t": "Minería con nave",
+    "intro": "Lo más caro por SCU es Quantainium en Stanton, Stileron en Pyro y Savrilium en Nyx, pero necesitas Prospector o MOLE. Precio medio de venta, ya refinado.",
+    "bars": [
+     [
+      "Quantainium",
+      146000,
+      "Stanton",
+      "Legendario, volátil · Clio, Aaron Halo, Aberdeen, Arial, Calliope (~2 % de las rocas)"
+     ],
+     [
+      "Stileron",
+      141000,
+      "Pyro",
+      "Legendario · Akiro Cluster, Pyro I, Monox, Bloom (~2 %)"
+     ],
+     [
+      "Savrilium",
+      116000,
+      "Nyx",
+      "Legendario · geoda de Breaker Stations (67–100 %); Glaciem Ring y Keeger Belt (~2 %)"
+     ],
+     [
+      "Riccite",
+      69000,
+      "Pyro",
+      "Épico · Akiro Cluster, Bloom, Pyro V-a, V-b (~8–10 %)"
+     ],
+     [
+      "Lindinium",
+      46000,
+      "Nyx",
+      "Épico · Glaciem Ring, Keeger Belt (~10 %)"
+     ],
+     [
+      "Ouratite",
+      45000,
+      "Stanton",
+      "Épico · Aberdeen, Arial, Hurston, cinturón de Yela (~10 %)"
+     ],
+     [
+      "Bexalite",
+      28700,
+      "Pyro",
+      "Raro · Pyro IV, Bloom, Pyro V-a, V-b (~18 %)"
+     ],
+     [
+      "Gold",
+      28500,
+      "Pyro",
+      "Raro · Pyro IV, Bloom, Pyro V-a, V-b (~18 %)"
+     ],
+     [
+      "Borase",
+      27000,
+      "Pyro",
+      "Raro · Pyro IV, Bloom, Pyro V-a, V-b (~18 %)"
+     ],
+     [
+      "Taranite",
+      26400,
+      "Stanton",
+      "Raro · Cellin, Clio, Euterpe, Yela (~18 %)"
+     ]
+    ],
+    "foot": "Nyx I (nuevo en 5.0): el mineral de nave sale en cualquier zona con rocas grandes y las rocas son más densas, así que Prospector y Golem rinden mejor que la MOLE. Regla práctica: en Stanton, Quantainium en las lunas de microTech y Hurston; en Pyro, Bloom y Akiro Cluster concentran casi todo; en Nyx, la geoda de Breaker Stations es la única fuente fiable de Savrilium."
+   },
+   "roc": {
+    "t": "ROC y a pie",
+    "intro": "Lo que puedes hacer ya: la Cutlass lleva el ROC y la Titan te deja en cualquier luna para minar con el multitool. Las gemas se venden en cSCU, así que una mochila llena son unos pocos miles de aUEC. En naranja, ROC.",
+    "bars": [
+     [
+      "Janalite",
+      1400000,
+      "Pyro",
+      "A pie · Bloom (Pyro III), cuevas de arena · 2 % (muy rara)"
+     ],
+     [
+      "Hadanite",
+      470000,
+      "Pyro",
+      "A pie · Pyro I, Aberdeen y 16 sitios en Stanton y Pyro · ~6 %"
+     ],
+     [
+      "Sadaryx",
+      500000,
+      "Nyx",
+      "A pie · Breaker Stations · 25 %"
+     ],
+     [
+      "Feynmaline",
+      300000,
+      "Pyro",
+      "ROC · Pyro IV, Ignis, Fuego, Terminus · 100 % de las rocas ROC · también en Nyx I desde 5.0",
+      1
+     ],
+     [
+      "Dolivine",
+      125000,
+      "Pyro",
+      "A pie · Bloom (37 %), Calliope y cuevas de Hathor (18 %)"
+     ],
+     [
+      "Beradom",
+      130000,
+      "Pyro",
+      "ROC · Pyro I, Bloom, Fairo, Vatra · 100 % (50 % en Vatra)",
+      1
+     ],
+     [
+      "Aphorite",
+      90000,
+      "Pyro",
+      "A pie · Breaker Stations (75 %), Bloom (61 %), Hathor (30 %) · para ROC en Nyx I desde 5.0"
+     ],
+     [
+      "Glacosite",
+      90000,
+      "Pyro",
+      "ROC · Monox, Adir, Vuur, Vatra · 100 % (50 % en Vatra) · también en Nyx I desde 5.0",
+      1
+     ]
+    ],
+    "foot": "Nyx I (5.0): Glacosite, Feynmaline, Beryl y Aphorite para ROC en superficie (fractura el nodo antes de extraer); a pie, mejor en cuevas; recolectables nuevos y contenedores de 1/8 SCU para fabricar. Aún sin porcentajes. Jaclium, Saldynium y Carinite (cuevas de Hathor, 12–20 %) no tienen precio fiable. Vende las gemas en la terminal de admin (por ejemplo HDMS-Bezdek o HDMS-Lathan en Arial)."
+   },
+   "salv": {
+    "t": "Salvage",
+    "intro": "Ni la Titan ni la Cutlass llevan cabezales de salvage: sin Vulture solo queda raspar a pie (multitool Pyro RYT + Cambio-Lite SRT). Dónde vender RMC:",
+    "bars": [
+     [
+      "Endgame, Patch City, Starlight Service",
+      7700,
+      "Pyro",
+      "Terminal admin"
+     ],
+     [
+      "Terra Mills",
+      7400,
+      "Stanton",
+      ""
+     ],
+     [
+      "Orison Cloudview TDD, Pyro Gateway",
+      7100,
+      "Stanton",
+      ""
+     ],
+     [
+      "Lorville CBD",
+      6800,
+      "Stanton",
+      ""
+     ],
+     [
+      "New Babbage TDD",
+      6000,
+      "Stanton",
+      ""
+     ]
+    ],
+    "foot": "Construction Materials refinados: unos {{media:Construction Materials}} aUEC/SCU en terminales admin de Stanton. Vulture: Abrade (equilibrado), Cinch (más RMC, lento) o Trawler (rápido). Bug en 4.10.3: cajas vacías de Construction Salvage tras refinar dan \"Failed: Invalid\" al vender; vacíalas antes.",
+    "vivo": "RMC"
+   },
+   "ref": {
+    "t": "Refinar y vender"
+   },
+   "eq": {
+    "t": "Equipo"
+   }
+  },
+  "refs": [
+   [
+    "Stanton",
+    "ARC-L1 Wide Forest, CRU-L1 Ambitious Dream, HUR-L1 Green Glade, HUR-L2 Faithful Dream, MIC-L1 Shallow Frontier"
+   ],
+   [
+    "Pyro",
+    "Orbituary, Checkmate, Ruin Station, Stanton Gateway"
+   ],
+   [
+    "Nyx",
+    "Levski"
+   ]
+  ],
+  "gear": [
+   [
+    "Minería a pie",
+    "Multitool Pyro RYT + OreBit, armadura con mochila, tractor",
+    "Bajo"
+   ],
+   [
+    "Planetas calientes (Aberdeen, Arial, Pyro)",
+    "Traje Pembroke (Skutters en Grim Hex o Tammy and Sons en Lorville)",
+    "~14.000 traje + ~11.000 casco"
+   ],
+   [
+    "ROC",
+    "Greycat ROC o ROC-DS en la Cutlass; no lo llenes más de la mitad",
+    "Alquiler ~2.600 aUEC/día en estaciones L1"
+   ],
+   [
+    "Prospector, todoterreno",
+    "Helix I + Rieger C3 + Focus III",
+    "Nave no poseída"
+   ],
+   [
+    "Prospector, agresivo",
+    "Helix I + Surge + Stampede",
+    "Nave no poseída"
+   ],
+   [
+    "MOLE (grupo)",
+    "Frontal Helix II + Rieger C3, Surge, Stampede; laterales Hofstede II + Rieger C3 + Focus III",
+    "Nave no poseída"
+   ],
+   [
+    "Salvage a pie",
+    "Multitool Pyro RYT + Cambio-Lite SRT",
+    "Bajo"
+   ],
+   [
+    "Salvage con Vulture",
+    "Abrade, Cinch o Trawler",
+    "Nave no poseída"
+   ]
+  ],
+  "fav": [
+   [
+    "MG Scrip",
+    50,
+    "50"
+   ],
+   [
+    "Council Scrip",
+    50,
+    "50"
+   ],
+   [
+    "Carinite",
+    50,
+    "50 (el holograma dice 40)"
+   ],
+   [
+    "Irradiated Valakkar Pearl (AA)",
+    12,
+    "12 (en 4.9 eran 15)"
+   ]
+  ],
+  "witems": [
+   [
+    "Carinite y Carinite (Pure)",
+    "Cuevas de Aberdeen y Daymar que abren los láseres de Hathor (Align & Mine). Multitool. Pure es raro",
+    "Stanton",
+    "Favors, Prospector, Fortune, Taurus, Zeus Cargo",
+    "Alta"
+   ],
+   [
+    "MG Scrip",
+    "Mercenary Guild: Foxwell Patrol/Ambush, Gilly's Combat Gauntlet",
+    "Stanton",
+    "Favors",
+    "Alta"
+   ],
+   [
+    "Council Scrip",
+    "Headhunters, p. ej. \"Hunt Some Heads\" (16 Council Scrip)",
+    "Pyro",
+    "Favors",
+    "Alta"
+   ],
+   [
+    "Valakkar Pearl (AA, AAA) y Fang (Apex)",
+    "Valakkar irradiados en Lazarus Complex, Pyro I (zona Storm Breaker)",
+    "Pyro",
+    "Favors, Taurus, Idris-P, armaduras",
+    "Media"
+   ],
+   [
+    "Saldynium y Jaclium (Ore)",
+    "Align & Mine, junto al Carinite",
+    "Stanton",
+    "Prospector (30 y 40)",
+    "Media"
+   ],
+   [
+    "Ace Interceptor Helmet",
+    "Pilotos Ace en Foxwell y Headhunters Patrol; cajas marrones en Align & Mine y Storm Breaker",
+    "Stanton, Pyro",
+    "Zeus Cargo (10)",
+    "Media"
+   ],
+   [
+    "GCA Medal, 6th Platoon Medal, Tevarin War Service Marker",
+    "Pilotos Ace y cajas azules en Align & Mine y Storm Breaker",
+    "Stanton, Pyro",
+    "Intrepid, Zeus ES, Taurus",
+    "Media"
+   ],
+   [
+    "ASD Secure Drive",
+    "Investigación (dossier de Jorrit) en ASD Onyx; zona PvP",
+    "Stanton?",
+    "Golem (15)",
+    "Media"
+   ],
+   [
+    "RCMBNT-PWL/RGL/XTL",
+    "Ala nueva de ASD Onyx (Site-B \"Hyperion\")",
+    "Stanton?",
+    "Tratos de alto nivel",
+    "Media"
+   ],
+   [
+    "Yormandi Eye y Tongue",
+    "Jefe Yormandi bajo ASD Onyx Site B (palanca de la esclusa). Mejor en pareja",
+    "Stanton?",
+    "Tratos de equipo",
+    "Media"
+   ],
+   [
+    "DCHS-05 Comp-Board",
+    "Cámara del tesoro de Ruin Station con Crypt Keycard; también Board 5 en PYAM-EXHANG-0-1",
+    "Pyro",
+    "Sabre Peregrine",
+    "Media"
+   ],
+   [
+    "Vanduul Plating y Metal",
+    "Pilotos Vanduul en Nyx; contrabando de tech Vanduul",
+    "Nyx",
+    "Tratos militares",
+    "Media"
+   ],
+   [
+    "Quantainium (24 SCU)",
+    "Minería con nave (misión \"Want Polaris?\")",
+    "Stanton, Pyro",
+    "1 Polaris Bit",
+    "Alta"
+   ],
+   [
+    "Sadaryx",
+    "A mano en cuevas de las QV Breaker Stations, cinturón Keeger",
+    "Nyx",
+    "Tratos de 4.10",
+    "Media"
+   ],
+   [
+    "Savrilium (Ore)",
+    "Minería con nave en Glaciem Ring y Keeger Belt (2 %)",
+    "Nyx",
+    "Tratos de 4.10",
+    "Media"
+   ],
+   [
+    "Irradiated Kopion Horn",
+    "Kopions irradiados; contratos \"Cull Irradiated Kopions\" de Highpoint",
+    "Pyro",
+    "Tratos de equipo",
+    "Baja"
+   ],
+   [
+    "Tundra Kopion Horn",
+    "Praderas junto a las zonas nevadas de microTech",
+    "Stanton",
+    "Tratos de equipo",
+    "Media"
+   ],
+   [
+    "Large Artifact Fragment",
+    "Loot genérico y objetos de misión; sin ubicación exacta",
+    "?",
+    "Tratos de nave",
+    "Baja"
+   ],
+   [
+    "Bluemoon Fungus",
+    "Recolección en Nyx I (desde 5.0)",
+    "Nyx",
+    "?",
+    "Media"
+   ],
+   [
+    "Metamateriales (4 tipos)",
+    "Se fabrican con materias primas de calidad 700+ (Stileron, Riccite, Titanium, Savrilium, Quantainium puro, Pouchweed, WiDoW, colmillos Apex de Valakkar). Planos con misiones de Wikelo",
+    "—",
+    "Tiburon, Pitbull, Ironclad, Ironclad Assault, Starlite (5.0)",
+    "Media"
+   ],
+   [
+    "Metamaterial Test #146 / #152",
+    "Wikelo da el plano de un uso; se fabrica en un fabricator",
+    "—",
+    "L-22 Alpha Wolf, Clipper",
+    "Alta"
+   ],
+   [
+    "Polaris Bit",
+    "Solo con el trato de 24 SCU de Quantainium",
+    "—",
+    "Polaris (15)",
+    "Alta"
+   ]
+  ],
+  "wfleet": [
+   [
+    "MG Scrip (Foxwell, Gilly's Gauntlet)",
+    "Avenger Titan",
+    "Caza ágil para patrullas; también caen cascos y medallas de los Ace"
+   ],
+   [
+    "Council Scrip (Headhunters, Pyro)",
+    "Cutlass Black",
+    "Más blindaje y torreta para Pyro; cabe un compañero"
+   ],
+   [
+    "Carinite, Saldynium, Jaclium",
+    "Cutlass Black",
+    "Llevas multitool, armas y 46 SCU para el botín"
+   ],
+   [
+    "Perlas y colmillos de Valakkar",
+    "Cutlass Black",
+    "Viaje a Pyro con equipo FPS pesado; se caza a pie"
+   ],
+   [
+    "ASD Onyx",
+    "Cualquiera",
+    "Contenido a pie; la nave solo te lleva"
+   ],
+   [
+    "Ruin Station (DCHS-05)",
+    "Cutlass Black",
+    "Zona PvP en Pyro; mejor algo resistente"
+   ],
+   [
+    "Quantainium y Savrilium",
+    "Ninguna",
+    "Hace falta Prospector, MOLE o un amigo minero"
+   ]
+  ],
+  "src": [
+   [
+    "Notas de parche 5.0 LIVE (RSI Spectrum)",
+    "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes"
+   ],
+   [
+    "Resumen de las notas de 5.0 (Orvix Grid)",
+    "https://www.orvixgrid.com/next-patch"
+   ],
+   [
+    "Estado de 5.0 y parche LIVE (timesaver.gg)",
+    "https://timesaver.gg/blog/star-citizen-alpha-5-0-release-date-patch-notes-wipe"
+   ],
+   [
+    "Star Citizen Wiki",
+    "https://starcitizen.tools/Update:Star_Citizen_Alpha_5.0.0"
+   ],
+   [
+    "erkul.games: montar naves",
+    "https://www.erkul.games"
+   ],
+   [
+    "SPViewer",
+    "https://www.spviewer.eu"
+   ],
+   [
+    "UEX: precios y componentes",
+    "https://uexcorp.space/mining/pricing"
+   ],
+   [
+    "scminer.rocks: dónde minar (5.0)",
+    "https://scminer.rocks/data/where-to-mine"
+   ],
+   [
+    "scminer.rocks: directorio de minerales",
+    "https://scminer.rocks/data/mineral-directory"
+   ],
+   [
+    "Buscador de materiales (citizen-starter-guide)",
+    "https://citizen-starter-guide.com/star-citizen-mining-material-finder/"
+   ],
+   [
+    "Wikelo Tracker 4.10.3",
+    "https://citizen-starter-guide.com/star-citizen-wikelo-tracker/"
+   ],
+   [
+    "DPS de armas 4.10.3",
+    "https://citizen-starter-guide.com/star-citizen-ship-weapon-dps/"
+   ],
+   [
+    "Cómo ganar aUEC 4.10.3 (timesaver.gg)",
+    "https://timesaver.gg/blog/star-citizen-how-to-make-auec-fast-alpha-4-10-1"
+   ],
+   [
+    "Hauling 4.10 (timesaver.gg)",
+    "https://timesaver.gg/blog/star-citizen-hauling-guide-alpha-4-10"
+   ],
+   [
+    "Refinería 4.10.1 (timesaver.gg)",
+    "https://timesaver.gg/blog/star-citizen-refinery-guide-alpha-4-10-1"
+   ],
+   [
+    "Salvage 4.10 (timesaver.gg)",
+    "https://timesaver.gg/blog/star-citizen-salvage-guide-alpha-4-10"
+   ]
+  ],
+  "now": [
+   [
+    "Titan",
+    "Bounty VLRT → HRT",
+    "En 5.0 los umbrales de rango bajan y los HRT dan 4.000. Monta 2× M5A en las alas."
+   ],
+   [
+    "Cutlass",
+    "Hauling Small",
+    "Tablón del Interstellar Transport Guild en el Guild Hall. En 5.0 la Cutlass aguanta mucho más."
+   ],
+   [
+    "Cutlass + ROC",
+    "Feynmaline en Pyro IV",
+    "{{rango:Feynmaline}} aUEC/SCU, en el 100 % de las rocas ROC del planeta."
+   ]
+  ],
+  "metodos": [
+   [
+    "Dinyx Solventation",
+    93,
+    100,
+    "~93 %",
+    "Barato y muy lento. Para cuando no hay prisa."
+   ],
+   [
+    "Ferron Exchange",
+    90,
+    100,
+    "~90 %",
+    "Coste medio y mucho más rápido. El mejor equilibrio.",
+    1
+   ]
+  ]
+ }
+}
