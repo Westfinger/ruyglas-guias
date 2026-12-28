@@ -2,12 +2,12 @@
  "esquema": 1,
  "parche": "5.0.0",
  "nombre": "New Horizons",
- "fecha": "2026-12-23",
- "rev": "2026-12-23T03:40:28Z",
+ "fecha": "2026-12-28",
+ "rev": "2026-12-28T08:56:57Z",
  "html": {
   "inicio": "<h2>Bounty con la Titan, carga con la Cutlass y ROC en Pyro IV</h2>\n<p class=\"lead\">Todo está calculado para el parche LIVE 5.0.0 \"New Horizons\" (18 dic 2026). Los métodos de varios millones por hora (salvage grande, hauling Master en Pyro, InterSec contra Vanduul) piden naves más grandes o grupo: son el objetivo a medio plazo.</p>",
   "siguiente": "<h3>Siguiente nave que más multiplica ingresos</h3>\n<div class=\"grid\">\n<div><div class=\"big\">Drake Vulture</div><p>Salvage en solitario, tranquilo. El buffer pasó de 13 a 16 SCU en 4.10.3. El RMC se vende hasta a {{top:RMC}} aUEC/SCU.</p></div>\n<div><div class=\"big\">MISC Prospector</div><p>Minería de Quantainium ({{media:Quantainium}} aUEC/SCU) y Stileron ({{media:Stileron}}). En Nyx I las rocas son más densas y rinde mejor que la MOLE. En 5.0 los pedidos de Shubin piden mucha menos cantidad.</p></div>\n<div><div class=\"big\">Carguero 100+ SCU</div><p>Hauling interestelar: en 4.10.3 hasta 1,14 M por contrato (rango Master). En 5.0 va por rango del Interstellar Transport Guild. Se puede alquilar antes de comprar.</p></div>\n</div>",
-  "hangar": "<p class=\"lead\">Loadouts PvE para volar solo, revisados para 5.0.0. Los componentes militares y sigilosos siguen sin venderse en tienda, así que aquí va primero lo que puedes comprar (grado A industrial, competición o civil).</p>\n<div class=\"warn\">Combate en 5.0: energía +145 % de daño, balística hasta +116 % y misiles +145 %. El escudo absorbe hasta el 80 % de la bala. La Titan (caza ligero) pierde un 8 % de armadura; la Cutlass (casco medio) gana entre un 21 % y un 130 %. Escudos S1: +17 % capacidad y +30 % regeneración; S2: −4 % y +30 %. Los DPS de abajo son de 4.10.3: las proporciones entre láseres no cambian.</div>",
+  "hangar": "<p class=\"lead\">Loadouts PvE para volar solo, revisados para 5.0.0. Los componentes militares y sigilosos siguen sin venderse en tienda, así que aquí va primero lo que puedes comprar (grado A industrial, competición o civil).</p>\n<div class=\"warn\">Combate en 5.0: energía +145 % de daño, balística hasta +116 % y misiles +145 %. El escudo absorbe hasta el 80 % de la bala. La Titan (caza ligero) pierde un 8 % de armadura; la Cutlass (casco medio) gana entre un 21 % y un 130 %. Escudos S1: +17 % capacidad y +30 % regeneración; S2: −4 % y +30 %. Los DPS de abajo son de 5.0.0, sin contar armadura ni escudo del enemigo. A menos de 1,2 km, la escopeta láser Dominance-3 (S3) da más sobre el papel que la M5A (2.279 DPS), pero dispersa los disparos; no está probada en el juego.</div>",
   "hangarNota": "<p class=\"mu\">Monta y comprueba DPS, energía y firma en <a href=\"https://www.erkul.games\">erkul.games</a> o <a href=\"https://www.spviewer.eu\">SPViewer</a>.</p>",
   "hangarPie": "<div class=\"warn\">Militares (FR-66, FR-86, JS-300, JS-400, Glacier, Avalanche) solo salen de botín en centros de distribución, búnkeres, ASD y pecios de Nyx, de planos de fabricación o del mercado entre jugadores. Un JS-400 ronda los 5 M aUEC allí.</div>",
   "contratos": "<p class=\"lead\">Pago base del contrato mejor pagado de cada tipo en 4.10.3, como referencia: los pagos de 5.0 aún no están publicados. En 5.0 los contratos de gremio se cogen en los tablones del Guild Hall. En naranja, lo que puedes hacer ya con tu flota.</p>",
@@ -34,20 +34,25 @@
      "Caza ligero",
      "1 tripulante"
     ],
-    "intro": "Para cazarrecompensas y combate ligero, lo que más rinde sigue siendo poner dos M5A Cannon en las alas: un 25 % más de DPS que las Omnisky IX de serie (684 frente a 547 en 4.10.3; 5.0 sube igual todos los láseres), sin gastar munición. En 5.0 la Titan tiene menos armadura: prioriza escudos y no te quedes quieto.",
+    "intro": "Para cazarrecompensas y combate ligero, pon dos M5A Cannon en las alas: un 25 % más de DPS que las Omnisky IX de serie (1.675 frente a 1.340 por arma), sin gastar munición. Después, cambia la gatling de la nariz por una M6A Cannon. En 5.0 la Titan tiene menos armadura: prioriza escudos y no te quedes quieto.",
     "rows": [
      [
       "Nariz (S4, gimbal)",
       "Revenant Gatling S4",
-      "Mantener Revenant, o AD4B si la encuentras",
-      "Ambas 1.266 DPS en 4.10.3. En 5.0 la bala sube menos y el escudo la absorbe más: si erkul muestra que una láser S4 (M6A Cannon) la supera, cámbiala",
-      0
+      "1× M6A Cannon",
+      "2.512 DPS frente a 1.914 de la Revenant (31 % más; 15 % más en fuego sostenido); láser, sin munición. Déjala para el final, después de los escudos. La AD4B ya no compensa: 1.307 DPS",
+      160626,
+      "t-m6a",
+      [
+       1,
+       "M6A Cannon"
+      ]
      ],
      [
       "Alas (2× S3, gimbal)",
       "Omnisky IX Cannon",
       "2× M5A Cannon",
-      "25 % más DPS que la Omnisky IX y 43 % más en fuego sostenido (4.10.3); láser, sin munición",
+      "25 % más DPS que la Omnisky IX (1.675 frente a 1.340) y 43 % más en fuego sostenido (1.019 frente a 711); láser, sin munición",
       39000,
       "t-m5a",
       [
@@ -106,7 +111,7 @@
       0
      ]
     ],
-    "warn": "La armadura y varios componentes figuran como bloqueados en la wiki: comprueba en erkul qué ranuras se pueden cambiar. Con una sola planta S1, mira también que la energía alcanza para las M5A con escudos activos; no está verificado.",
+    "warn": "La armadura y varios componentes figuran como bloqueados en la wiki: comprueba en erkul qué ranuras se pueden cambiar. Con una sola planta S1, mira también que la energía alcanza para las M5A y la M6A con escudos activos; no está verificado.",
     "pts": [
      [
       0.5,
@@ -148,7 +153,7 @@
       "Armas del piloto (4× S3)",
       "2× Mantis GT-220 y 2× CF-337",
       "4× M5A Cannon",
-      "Láser, sin munición; en 5.0 la energía sube más que la bala. Cada una cuesta {{pieza:M5A Cannon}} aUEC: cómpralas de dos en dos, después del escudo",
+      "6.700 DPS entre las cuatro, frente a 5.130 de serie; láser, sin munición. Cada una cuesta {{pieza:M5A Cannon}} aUEC: cómpralas de dos en dos, después del escudo",
       78000,
       "c-m5a",
       [
@@ -160,7 +165,7 @@
       "Mientras ahorras",
       "2× Mantis GT-220 y 2× CF-337",
       "4× CF-337, gratis",
-      "Pasa las dos CF-337 de la torreta a los huecos de las Mantis y las Mantis a la torreta. Dan el 80 % del DPS de cuatro M5A (67 % en fuego sostenido, 4.10.3). No está probado en el juego. No mezcles Mantis con láser: en 5.0 el escudo absorbe hasta el 80 % de la bala",
+      "Pasa las dos CF-337 de la torreta a los huecos de las Mantis y las Mantis a la torreta. Dan 5.882 DPS, el 88 % de cuatro M5A (74 % en fuego sostenido). No está probado en el juego. No mezcles Mantis con láser: en 5.0 el escudo absorbe hasta el 80 % de la bala",
       0
      ],
      [
@@ -330,6 +335,13 @@
     "19.000 a 20.000",
     "Centermass (Area18, New Babbage), Crusader Showroom (Orison), CRU-L5, HUR-L5",
     "M5A Cannon"
+   ],
+   [
+    "M6A Cannon (arma)",
+    "S4",
+    "161.000 a 176.000",
+    "Pyro Gateway, Orison, Area18 y otras",
+    "M6A Cannon"
    ]
   ],
   "missions": [
